@@ -1,176 +1,91 @@
-# 👨🏻‍💻 Raphael Feijó Salles
-
-**`Engenheiro de Software Full-Stack`**
-
-Me chamo Raphael Feijó Salles, tenho 18 anos e sou de Londrina, PR. Sou apaixonado por arquitetura de software, alta performance e clean code. Atualmente, curso Sistemas de Informação na UTFPR, agregando ao meu semestre de bagagem prévia em Engenharia de Software e Ciências Contábeis para desenvolver soluções voltadas a regras de negócio complexas. Atuo liderando projetos de impacto e desenvolvendo aplicações completas e escaláveis, desde o banco de dados até a interface.
-
-<p align="left">
-    <a href="https://www.linkedin.com/in/raphaelfeijosalles/">
-        <img 
-            alt="LinkedIn" 
-            title="Conecte-se comigo no LinkedIn" 
-            src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white&color=0A66C2"
-        />
-    </a>
-    <a href="https://github.com/RaphaelFeijoSalles?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/RaphaelFeijoSalles?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/RaphaelFeijoSalles?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/RaphaelFeijoSalles?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+<h1 align="center">Raphael Feijó Salles</h1>
+<p align="center"><strong>Desenvolvedor de software · Java & Spring Boot · Full Stack</strong></p>
+<p align="center">Sistemas de Informação — UTFPR, Londrina/PR</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/raphaelfeijosalles/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://linktr.ee/raphaelfeijosalles"><img src="https://img.shields.io/badge/Contato_e_links-24292F?style=for-the-badge&logo=linktree&logoColor=white" alt="Contato e links"></a>
+  <a href="https://github.com/RaphaelFeijoSalles?tab=repositories"><img src="https://img.shields.io/badge/Repositórios-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios"></a>
 </p>
 
----
+## Sobre mim
 
-### 🚀 Projetos em Destaque
+Desenvolvo aplicações web com foco em **backend Java, regras de negócio, integração de sistemas e dados**. Gosto de acompanhar o ciclo completo de um produto: entender o problema, modelar o domínio, construir APIs e interfaces, testar e cuidar da operação.
 
-*   📈 **AçõesJá:** Hub de inteligência financeira. Pipeline ETL complexo processando 10 anos de dados da CVM, com fallback em múltiplas camadas e análises auxiliadas por Inteligência Artificial. <br> 🔗 **[Acessar Repositório Showcase](https://github.com/RaphaelFeijoSalles/acoes-ja-showcase)**
-*   💻 **[SallesLab / SallesDev](https://salles-dev.vercel.app/marketing):** Plataforma educacional gamificada com integração profunda à API do GitHub (orquestração automática de repositórios, issues e branches).
-*   🤝 **Espalhadeiras do Bem:** Liderança técnica na construção multiplataforma de um ecossistema de impacto social.
-*   🎓 **[Sistema CASIS](https://sistema-casis.vercel.app/):** Automação na geração de PDFs e envio de e-mails para certificados estudantis, integrando regras de negócio em templates. <br> 🔗 **[Acessar Repositório Open Source](https://github.com/RaphaelFeijoSalles/sistemaCasis)**
-*   🧠 **[Portfólio Eneida Feijó](https://eneidafeijo.com):** Desenvolvimento de plataforma responsiva com checkout nativo integrado à InfinitePay, webhooks de confirmação e automação de gestão via planilhas. <br> 🔗 **[Acessar Repositório](https://github.com/RaphaelFeijoSalles/portifolio-psicologa-eneida)**
+Atualmente curso Sistemas de Informação na UTFPR e atuo em iniciativas de digitalização de processos institucionais, além de desenvolver produtos próprios. Tenho interesse especial em arquitetura de software, automação de engenharia, sistemas financeiros e soluções que reduzam trabalho manual.
 
----
+## Projeto principal — AçõesJá
 
-### 💻 Linguagens
+<a href="https://github.com/RaphaelFeijoSalles/acoes-ja-showcase">
+  <img src="https://raw.githubusercontent.com/RaphaelFeijoSalles/acoes-ja-showcase/main/images/acoes-ja-banner.png" alt="AçõesJá — plataforma de análise de ativos brasileiros" width="100%">
+</a>
 
-<img 
-    align="left" 
-    alt="Java"
-    title="Java" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python"
-    title="Python" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
+Plataforma full-stack de análise financeira brasileira. Consolida dados públicos da CVM, permite pesquisa de ativos, consulta a fundamentos e históricos e organização de uma carteira de acompanhamento.
 
-<br/>
-<br/>
+**Java 25 · Spring Boot · PostgreSQL · Next.js · React · TypeScript**
 
-### 🛠️ Frameworks & Ferramentas
+O projeto reúne ingestão de dados, autenticação, persistência, regras de negócio, painel administrativo e experiência responsiva. A demonstração pública é beta; o provedor externo de IA permanece desativado conforme a documentação.
 
-<img 
-    align="left" 
-    alt="Spring"
-    title="Spring Boot" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Node.js" 
-    title="Node.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PostgreSQL" 
-    title="PostgreSQL"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Docker" 
-    title="Docker"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind CSS" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Linux" 
-    title="Linux"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" 
-/>
+**[Conhecer a arquitetura e o showcase](https://github.com/RaphaelFeijoSalles/acoes-ja-showcase)** · **[Abrir aplicação](https://acoesja.com.br)**
 
-<br/>
-<br/>
+## Projetos selecionados
 
-### 📊 Estatísticas
+| Projeto | Problema e diferencial técnico | Tecnologias / links |
+| :--- | :--- | :--- |
+| **Sistema CASIS** | Automação da emissão de certificados acadêmicos, com geração de PDF, envio por e-mail e integração com serviços Google. | Java, Spring Boot, React · [Código e arquitetura](https://github.com/RaphaelFeijoSalles/sistemaCasis) · [Aplicação](https://sistema-casis.vercel.app/) |
+| **Eneida Feijó** | Site profissional com páginas de eventos e produtos, componentes reutilizáveis, checkout e webhook. | JavaScript, PHP, HTML/CSS · [Site](https://eneidafeijo.com) · [Código](https://github.com/RaphaelFeijoSalles/portifolio-psicologa-eneida) |
+| **Rede Raiz** | MVP acadêmico de comércio comunitário: anúncios, acordos, sessões, persistência, negociação e acessibilidade. | Python, React, API REST · [Código e documentação](https://github.com/RaphaelFeijoSalles/rede-raiz) |
+| **Origem Única** | Projeto em equipe no Smart Cities Hackathon Londrina 2026, voltado à governança e conciliação de dados públicos de habitação. | Dados públicos, APIs, prototipação · [Repositório](https://github.com/RaphaelFeijoSalles/smartcities-ldn-2026) · [Protótipo](https://raphaelfeijosalles.github.io/smartcities-ldn-2026/tools/origem-unica/) |
+| **Mercado Flex** | Protótipo acadêmico de checkout, com domínio, caso de uso, contrato de gateway e testes de finalização. | Java, Spring Boot, React, TypeScript · [Código](https://github.com/RaphaelFeijoSalles/mercado-flex-utfpr) |
+
+### Engenharia, pesquisa e outros projetos
+
+- **Automação de engenharia (SallesDev Harness):** orquestração multi-repositório baseada em issues, planejamento, testes e revisão humana de PRs. Desenvolvimento privado.
+- **Sistemas institucionais (ITEA/CEAL):** digitalização de processos, documentação e desenvolvimento de ferramentas internas. Código institucional não divulgado neste perfil.
+- [**Algoritmos genéticos**](https://github.com/RaphaelFeijoSalles/projeto-ed2) — otimização combinatória e funções de benchmark em Python, projeto acadêmico em equipe.
+- [**Nisaba**](https://github.com/RaphaelFeijoSalles/nisaba) — starter de MVP/hackathon para simulação e rastreabilidade de regras tributárias.
+- [**Espalhadeiras do Bem**](https://github.com/RaphaelFeijoSalles/espalhadeiras-do-bem) — especificações de arquitetura e proteção de dados para uma plataforma de impacto social.
+- [**Extrato para Planilha**](https://github.com/RaphaelFeijoSalles/extrato-para-planilha) — MVP de organização de movimentações bancárias no navegador.
+
+## Stack
 
 <p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats-raphaelfeijosalles-projects.vercel.app/api?username=RaphaelFeijoSalles&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_rank=true&locale=pt-br" 
-  />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs" alt="Next.js">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+</p>
 
-  <img 
-      align="left" 
-      alt="Top Languages" 
-      height="200" 
-      src="https://github-readme-stats-raphaelfeijosalles-projects.vercel.app/api/top-langs/?username=RaphaelFeijoSalles&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+**Backend:** APIs REST, Spring Data JPA, JDBC, modelagem relacional e documental, integrações externas e testes.
+
+**Frontend:** React, Next.js, TypeScript, componentes e responsividade.
+
+**Engenharia:** Git, Docker, CI/CD, documentação técnica, revisão de código e separação de ambientes.
+
+### Fundamentos de Java e estruturas de dados
+
+| Repositório | Conceitos |
+| :--- | :--- |
+| [Spring Web + JPA](https://github.com/RaphaelFeijoSalles/demo-springweb-jpa) | API REST, ORM, relacionamentos e persistência relacional |
+| [Spring Web + MongoDB](https://github.com/RaphaelFeijoSalles/demo-springweb-mongo) | DTOs, consultas e modelagem NoSQL |
+| [DAO + JDBC](https://github.com/RaphaelFeijoSalles/demo-dao-jdbc) | Acesso a dados, interfaces e padrões DAO |
+| [Chess System Java](https://github.com/RaphaelFeijoSalles/chess-system-java) | Orientação a objetos e regras de domínio |
+| [LeetCode Tracker](https://github.com/RaphaelFeijoSalles/leetcode-tracker) | Organização de estudos de algoritmos com React e TypeScript |
+
+## English
+
+I'm a software developer and Information Systems student at UTFPR, Brazil, focused on Java, Spring Boot and full-stack applications. My interests include backend architecture, data-intensive systems, software automation and real-world business processes.
+
+Start with the [AçõesJá English showcase](https://github.com/RaphaelFeijoSalles/acoes-ja-showcase/blob/main/README-en.md) for a closer look at a full-stack project.
+
+---
+
+<p align="center">
+  <strong>Vamos conversar?</strong> · <a href="https://www.linkedin.com/in/raphaelfeijosalles/">LinkedIn</a> · <a href="https://linktr.ee/raphaelfeijosalles">Contato e links</a>
 </p>
