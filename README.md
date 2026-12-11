@@ -13,6 +13,10 @@ Desenvolvo aplicações web com foco em **backend Java, regras de negócio, inte
 
 Atualmente curso Sistemas de Informação na UTFPR e atuo em iniciativas de digitalização de processos institucionais, além de desenvolver produtos próprios. Tenho interesse especial em arquitetura de software, automação de engenharia, sistemas financeiros e soluções que reduzam trabalho manual.
 
+### Pesquisa aplicada
+
+**SENAI / Sistema Fiep — projeto de pesquisa em Inteligência Artificial em parceria com a Electrolux** · início previsto para 14/12/2026. Interesse de pesquisa em análise de dados e séries temporais aplicadas a problemas industriais.
+
 ## Projeto principal — AçõesJá
 
 <a href="https://github.com/RaphaelFeijoSalles/acoes-ja-showcase">
@@ -77,6 +81,19 @@ O projeto reúne ingestão de dados, autenticação, persistência, regras de ne
 | [DAO + JDBC](https://github.com/RaphaelFeijoSalles/demo-dao-jdbc) | Acesso a dados, interfaces e padrões DAO |
 | [Chess System Java](https://github.com/RaphaelFeijoSalles/chess-system-java) | Orientação a objetos e regras de domínio |
 | [LeetCode Tracker](https://github.com/RaphaelFeijoSalles/leetcode-tracker) | Organização de estudos de algoritmos com React e TypeScript |
+
+## Atividade no GitHub
+
+<p align="center">
+  <a href="https://github.com/RaphaelFeijoSalles">
+    <img width="55%" src="https://github-readme-stats-raphaelfeijosalles-projects.vercel.app/api?username=RaphaelFeijoSalles&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;count_private=true&amp;hide_rank=true&amp;locale=pt-br" alt="Estatísticas de atividade no GitHub">
+  </a>
+  <a href="https://github.com/RaphaelFeijoSalles?tab=repositories">
+    <img width="40%" src="https://github-readme-stats-raphaelfeijosalles-projects.vercel.app/api/top-langs/?username=RaphaelFeijoSalles&amp;theme=tokyonight&amp;layout=compact&amp;custom_title=Tecnologias&amp;langs_count=6" alt="Linguagens mais utilizadas nos repositórios">
+  </a>
+</p>
+
+<p align="center"><sub>Os gráficos refletem dados disponíveis ao serviço de estatísticas; distribuição de linguagens não é uma medida de proficiência.</sub></p>
 
 ## English
 
